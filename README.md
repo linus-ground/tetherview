@@ -2,6 +2,8 @@
 
 Tetherview is a low-latency HDMI capture card viewer for macOS. Connect another Mac, an Apple TV, a game console, or any HDMI source to a USB capture card and watch it in a window on your Mac.
 
+![Tetherview showing another computer's desktop](docs/screenshots/main.png)
+
 This repository is used for distribution only. It contains no source code. Installers (DMG) are published under [Releases](https://github.com/linus-ground/tetherview/releases), and the website and update feed are served from [GitHub Pages](https://linus-ground.github.io/tetherview/).
 
 ## Requirements
@@ -55,6 +57,7 @@ Third-party components and their licenses are listed in [THIRD-PARTY-NOTICES.md]
 | Path | Description |
 |------|-------------|
 | `docs/index.html` | Website (GitHub Pages) |
+| `docs/screenshots/` | Screenshot for the website. It is an illustration: the source screen shown inside the window is made up. |
 | `docs/appcast.xml` | Update feed read by the app. Each release is signed with an EdDSA key, and the app installs only updates whose signature matches. |
 | `LICENSE.md` | License |
 | `THIRD-PARTY-NOTICES.md` | Third-party notices |
