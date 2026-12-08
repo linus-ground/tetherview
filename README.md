@@ -35,6 +35,7 @@ This repository is used for distribution only. It contains no source code. Insta
 |----------|--------|
 | ⌘S | Save a screenshot |
 | ⌘R | Reconnect the stream |
+| ⌘B | Swap red and blue, if a card delivers them exchanged |
 | ⌘I | Show or hide statistics (frame rate, drops, latency, format) |
 | ⌃⌘F | Enter or leave full screen (or double-click the video) |
 | ⌘1 | Resize the window to the video's actual size |
