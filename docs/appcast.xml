@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tetherview update feed (Sparkle). Maintained by Distribution/release.sh; do not edit by hand. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Tetherview</title>
+    <link>https://linus-ground.github.io/tetherview/appcast.xml</link>
+    <language>en</language>
+    <!-- New releases are inserted directly below this line. -->
+    <item>
+      <title>Tetherview 1.2.0</title>
+      <pubDate>Tue, 08 Dec 2026 17:29:54 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 14 or later. Runs on Apple silicon and Intel Macs.</p><ul><li>First public release of Tetherview, a low-latency HDMI capture card viewer.</li><li>Video is drawn with Metal and always shows the newest frame.</li><li>Automatic color range is remembered for each capture card.</li><li>Your Mac&#x27;s display stays awake while the video is visible.</li><li>Statistics (⌘I) show the frame rate received from the card and the rate that reaches the screen.</li><li>Tetherview updates itself: it checks once a day and offers to install new versions.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/tetherview/releases/download/v1.2.0/Tetherview-1.2.0.dmg" length="1216916" type="application/octet-stream" sparkle:edSignature="G00oRrMUu/M8j3zKlzwUraj9MvYbArjiTVR8sNv9UUovpnp0gU+Wqqq7df1ISkKXg2kY/ErCIKRs9aoCdf8zAQ=="/>
+    </item>
+  </channel>
+</rss>
