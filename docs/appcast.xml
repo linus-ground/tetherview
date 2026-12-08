@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Tetherview 1.2.1</title>
+      <pubDate>Tue, 08 Dec 2026 17:46:25 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 14 or later. Runs on Apple silicon and Intel Macs.</p><ul><li>New: Swap Red/Blue (⌘B, also in Settings). Some capture cards occasionally deliver the picture with red and blue exchanged; this corrects it at once, without restarting the stream. It turns itself off when the stream restarts.</li><li>Tetherview keeps a small diagnostics log (numbers only, never picture content) in ~/Library/Logs/Tetherview to help find the cause of that fault.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/tetherview/releases/download/v1.2.1/Tetherview-1.2.1.dmg" length="1223296" type="application/octet-stream" sparkle:edSignature="r2Qg5T1zPWfHCjFQ6Ioxqm8Z1ggyL7kKxTFXZ1oXeXA5lQmbvGFOLpHH1GIDAV9zcQuVNIG9cSX2r21iIUFHCw=="/>
+    </item>
+    <item>
       <title>Tetherview 1.2.0</title>
       <pubDate>Tue, 08 Dec 2026 17:29:54 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
